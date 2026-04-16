@@ -1,0 +1,14 @@
+{
+    "vendor1.csv": {
+        "message": "Error: [Errno 13] Permission denied: 'bronze\\\\vendor1.csv'",
+        "timestamp": "2026-04-16 13:28:18"
+    },
+    "vendor2.csv": {
+        "message": "Loaded successfully",
+        "timestamp": "2026-04-16 13:28:18"
+    },
+    "vendor3.csv": {
+        "message": "Loaded successfully",
+        "timestamp": "2026-04-16 13:28:18"
+    }
+}
